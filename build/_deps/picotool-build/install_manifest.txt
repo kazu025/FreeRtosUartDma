@@ -1,0 +1,7 @@
+/home/kazu/pico/012-FreeRtOsDMA/build/_deps/picotool/picotool
+/home/kazu/pico/012-FreeRtOsDMA/build/_deps/picotool/picotoolTargets.cmake
+/home/kazu/pico/012-FreeRtOsDMA/build/_deps/picotool/picotoolTargets-release.cmake
+/home/kazu/pico/012-FreeRtOsDMA/build/_deps/picotool/picotoolConfig.cmake
+/home/kazu/pico/012-FreeRtOsDMA/build/_deps/picotool/picotoolConfigVersion.cmake
+/home/kazu/pico/012-FreeRtOsDMA/build/_deps/picotool/enc_bootloader.elf
+/home/kazu/pico/012-FreeRtOsDMA/build/_deps/picotool/enc_bootloader_mbedtls.elf
